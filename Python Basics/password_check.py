@@ -1,17 +1,17 @@
-# password=input("Enter your password: ")
-# min_length=8
+password=input("Enter your password: ")
+min_length=8
 
-# def check_password_strength(password,min_length):
-#     if len(password)>=min_length:
-#         return True
-#     else:
-#         return False
+def check_password_strength(password,min_length):
+    if len(password)>=min_length:
+        return True
+    else:
+        return False
     
 
-# if check_password_strength(password,min_length):
-#     print("Strong password")
-# else:
-#     print("Weak password, must be at least 8 characters long")    
+if check_password_strength(password,min_length):
+    print("Strong password")
+else:
+    print("Weak password, must be at least 8 characters long")    
 
 
 

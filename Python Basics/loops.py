@@ -1,34 +1,35 @@
-# for i in range(1,11):
-# for  i in range(1,11):
-#     print(i)
+# for loop
+     
+for  i in range(1,11):
+    print(i)
 
 
-# for charecter in "Python":
-# name="Python"
-# for charecter in name:
-#     print(charecter)
-# for i in range(1, 10, 2):  # odd numbers
-#     print(i)
+for charecter in "Python":
+  name="Python"
+for charecter in name:
+    print(charecter)
+for i in range(1, 10, 2):  # odd numbers
+    print(i)
 
 
 # nasted loop 
 
-# colors1=["red","green","blue"]
-# colors2=["yellow","black","white"]
+colors1=["red","green","blue"]
+colors2=["yellow","black","white"]
 
-# for color1 in colors1:
-#     print("Lopping through the first list")
-#     print(color1)
-#     for color2 in colors2:
-#         print(color1,color2)
+for color1 in colors1:
+    print("Lopping through the first list")
+    print(color1)
+    for color2 in colors2:
+        print(color1,color2)
 
 
 # while loop
-# i=0 
+i=0 
 
-# while i<10:
-#     print(i)
-#     i+=1
+while i<10:
+    print(i)
+    i+=1
 
 
 
