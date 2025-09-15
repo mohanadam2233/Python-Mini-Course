@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Tasbih Counter</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='counter.css') }}">
+</head>
+<body>
+    <div class="tasbih-counter">
+        <div class="display">{{ counter }}</div>
+
+        <form id="tasbih-form" method="POST">
+            <button type="submit" name="action" value="save" class="btn small">Save</button>
+            <button type="submit" name="action" value="count" class="btn large">Count</button>
+            <button type="submit" name="action" value="clear" class="btn small">Reset</button>
+        </form>
+
+        <div class="saved">
+            <h3>Saved Counts:</h3>
+            <ul id="saved-list">
+                {% for value in saved_counts %}
+                    <li>{{ value }}</li>
+                {% endfor %}
+            </ul>
+        </div>
+    </div>
+</body>
+</html>

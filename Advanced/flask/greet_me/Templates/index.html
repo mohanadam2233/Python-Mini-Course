@@ -1,0 +1,16 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Home Page</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Welcome to Greeting App!</h1>
+    <p>Enter your name to get a personalized greeting:</p>
+    <form method="POST">
+        <input type="text" name="name" placeholder="Enter your name" required>
+        <button type="submit">Greet Me</button>
+    </form>
+    <a href="/about">About</a>
+</body>
+</html>
